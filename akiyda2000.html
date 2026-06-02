@@ -1,0 +1,800 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Akiyda 2000 Ltd – Kenya's Freshest Bread Since 2000</title>
+<meta name="description" content="Akiyda 2000 Ltd manufactures and distributes premium baked products across Kenya and Tanzania. Makers of Akyida Bread – fresh, wholesome, irresistible. Located in Nairobi, Kenya.">
+<meta name="keywords" content="Akiyda bread, Akyida brand, bakery Nairobi, fresh bread Kenya, bakers Kenya, bread distribution Kenya Tanzania, white bread, brown bread">
+<meta property="og:title" content="Akiyda 2000 Ltd – Kenya's Freshest Bread">
+<meta property="og:description" content="Premium baked products manufactured and distributed across Kenya and Tanzania since 2000. Fresh. Quality. Irresistible.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://akiyda2000.co.ke">
+<!-- Structured Data for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FoodEstablishment",
+  "name": "Akiyda 2000 Ltd",
+  "description": "Manufacturer and distributor of baked products under the Akyida Brand. Premium fresh bread available in white and brown, 200g to 1.5kg.",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Behind City Mattress Opp City Stadium Factory St",
+    "addressLocality": "Nairobi",
+    "postalCode": "17982-00500",
+    "addressCountry": "KE"
+  },
+  "telephone": "+254731999944",
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": -1.28333,
+    "longitude": 36.8167
+  },
+  "servesCuisine": "Bakery",
+  "priceRange": "KSh",
+  "openingHours": "Mo-Sa 06:00-18:00"
+}
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --wheat: #F5E6C8;
+    --amber: #C8862A;
+    --dark-amber: #8B5E1A;
+    --crust: #3D2608;
+    --cream: #FDF8EF;
+    --green: #2D5A27;
+    --light-green: #4A7C43;
+    --white: #FFFFFF;
+    --text-dark: #1A0E05;
+    --text-mid: #4A3520;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--cream);
+    color: var(--text-dark);
+    overflow-x: hidden;
+  }
+
+  /* ─── NAV ─── */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 1.1rem 5%;
+    background: rgba(253,248,239,0.92);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(200,134,42,0.15);
+  }
+  .nav-logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.45rem; font-weight: 900;
+    color: var(--crust);
+    letter-spacing: -0.02em;
+  }
+  .nav-logo span { color: var(--amber); }
+  .nav-links { display: flex; gap: 2.2rem; list-style: none; }
+  .nav-links a {
+    text-decoration: none; font-size: 0.9rem; font-weight: 500;
+    color: var(--text-mid); letter-spacing: 0.04em; text-transform: uppercase;
+    transition: color 0.2s;
+  }
+  .nav-links a:hover { color: var(--amber); }
+  .nav-cta {
+    background: var(--amber); color: var(--white);
+    padding: 0.6rem 1.4rem; border-radius: 2rem;
+    text-decoration: none; font-size: 0.85rem; font-weight: 500;
+    letter-spacing: 0.04em; transition: background 0.2s, transform 0.15s;
+  }
+  .nav-cta:hover { background: var(--dark-amber); transform: translateY(-1px); }
+
+  /* ─── HERO ─── */
+  .hero {
+    min-height: 100vh;
+    display: grid; grid-template-columns: 1fr 1fr;
+    align-items: center;
+    padding: 7rem 5% 4rem;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute; inset: 0;
+    background: radial-gradient(ellipse 80% 60% at 70% 50%, rgba(200,134,42,0.1) 0%, transparent 70%);
+    pointer-events: none;
+  }
+  .hero-text { animation: fadeUp 0.9s ease both; }
+  .hero-eyebrow {
+    display: inline-flex; align-items: center; gap: 0.6rem;
+    font-size: 0.78rem; font-weight: 500; letter-spacing: 0.14em;
+    text-transform: uppercase; color: var(--amber);
+    margin-bottom: 1.4rem;
+  }
+  .hero-eyebrow::before {
+    content: ''; width: 32px; height: 2px; background: var(--amber);
+  }
+  .hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(3rem, 6vw, 5.5rem);
+    font-weight: 900; line-height: 1.05;
+    color: var(--crust);
+    margin-bottom: 1.6rem;
+    letter-spacing: -0.02em;
+  }
+  .hero h1 em { font-style: italic; color: var(--amber); }
+  .hero p {
+    font-size: 1.1rem; line-height: 1.75;
+    color: var(--text-mid); max-width: 460px;
+    margin-bottom: 2.5rem; font-weight: 300;
+  }
+  .hero-btns { display: flex; gap: 1rem; flex-wrap: wrap; }
+  .btn-primary {
+    background: var(--crust); color: var(--cream);
+    padding: 0.9rem 2rem; border-radius: 2.5rem;
+    text-decoration: none; font-size: 0.9rem; font-weight: 500;
+    letter-spacing: 0.04em; transition: all 0.2s;
+  }
+  .btn-primary:hover { background: var(--dark-amber); transform: translateY(-2px); }
+  .btn-secondary {
+    border: 1.5px solid var(--amber); color: var(--amber);
+    padding: 0.9rem 2rem; border-radius: 2.5rem;
+    text-decoration: none; font-size: 0.9rem; font-weight: 500;
+    letter-spacing: 0.04em; transition: all 0.2s;
+  }
+  .btn-secondary:hover { background: var(--amber); color: var(--white); }
+
+  /* hero visual */
+  .hero-visual {
+    display: flex; justify-content: center; align-items: center;
+    position: relative; animation: fadeIn 1.2s ease both;
+  }
+  .bread-circle {
+    width: min(480px, 90%); aspect-ratio: 1;
+    background: radial-gradient(circle at 40% 40%, var(--wheat), var(--amber) 60%, var(--dark-amber));
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    position: relative;
+    box-shadow: 0 30px 80px rgba(139,94,26,0.35);
+  }
+  .bread-inner {
+    font-size: clamp(7rem, 14vw, 11rem);
+    filter: drop-shadow(0 8px 20px rgba(0,0,0,0.2));
+    animation: float 4s ease-in-out infinite;
+  }
+  .badge {
+    position: absolute; top: 12%; right: -2%;
+    background: var(--green); color: var(--white);
+    font-size: 0.72rem; font-weight: 500; letter-spacing: 0.06em;
+    padding: 0.55rem 1rem; border-radius: 2rem;
+    text-transform: uppercase;
+    box-shadow: 0 4px 16px rgba(45,90,39,0.4);
+  }
+
+
+  /* stats strip */
+  .stats-strip {
+    background: var(--crust); color: var(--cream);
+    display: flex; justify-content: center; gap: 0;
+    padding: 0;
+  }
+  .stat-item {
+    flex: 1; max-width: 280px;
+    padding: 2.2rem 2rem;
+    text-align: center;
+    border-right: 1px solid rgba(255,255,255,0.08);
+    position: relative;
+  }
+  .stat-item:last-child { border-right: none; }
+  .stat-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.8rem; font-weight: 900;
+    color: var(--amber); line-height: 1;
+    margin-bottom: 0.3rem;
+  }
+  .stat-label { font-size: 0.8rem; letter-spacing: 0.08em; text-transform: uppercase; opacity: 0.7; }
+
+  /* ─── ABOUT ─── */
+  .section { padding: 6rem 5%; }
+  .section-tag {
+    font-size: 0.75rem; font-weight: 500; letter-spacing: 0.14em;
+    text-transform: uppercase; color: var(--amber);
+    display: flex; align-items: center; gap: 0.6rem; margin-bottom: 1rem;
+  }
+  .section-tag::before { content: ''; width: 28px; height: 2px; background: var(--amber); }
+  h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 900; color: var(--crust);
+    line-height: 1.15; letter-spacing: -0.02em;
+  }
+  .about-grid {
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 5rem; align-items: center;
+  }
+  .about-text p {
+    font-size: 1rem; line-height: 1.8; color: var(--text-mid);
+    font-weight: 300; margin-top: 1.4rem;
+  }
+  .about-text p strong { color: var(--crust); font-weight: 500; }
+  .about-visual {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;
+  }
+  .about-card {
+    background: var(--white);
+    border-radius: 1.5rem; padding: 2rem 1.5rem;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.06);
+    transition: transform 0.25s, box-shadow 0.25s;
+  }
+  .about-card:hover { transform: translateY(-6px); box-shadow: 0 12px 40px rgba(0,0,0,0.1); }
+  .about-card:nth-child(2) { margin-top: 2rem; }
+  .about-card:nth-child(4) { margin-top: -2rem; }
+  .card-icon { font-size: 2.2rem; margin-bottom: 0.8rem; }
+  .about-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.05rem; font-weight: 700; color: var(--crust);
+    margin-bottom: 0.4rem;
+  }
+  .about-card p { font-size: 0.83rem; color: var(--text-mid); line-height: 1.6; font-weight: 300; margin: 0; }
+
+  /* ─── PRODUCTS ─── */
+  .products { background: var(--crust); padding: 6rem 5%; }
+  .products .section-tag { color: var(--wheat); }
+  .products .section-tag::before { background: var(--amber); }
+  .products h2 { color: var(--cream); margin-bottom: 0.5rem; }
+  .products-subtitle { color: rgba(253,248,239,0.6); font-size: 1rem; margin-bottom: 3.5rem; font-weight: 300; }
+  .products-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+  }
+  .product-card {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 1.5rem; padding: 2.2rem 1.8rem;
+    text-align: center; transition: all 0.3s;
+    cursor: default;
+  }
+  .product-card:hover {
+    background: rgba(200,134,42,0.2);
+    border-color: var(--amber);
+    transform: translateY(-4px);
+  }
+  .product-img {
+    width: 100%; height: 160px;
+    object-fit: cover;
+    border-radius: 1rem;
+    margin-bottom: 1.1rem;
+    display: block;
+    background: linear-gradient(135deg, var(--wheat), var(--amber));
+  }
+  .product-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.2rem; font-weight: 700; color: var(--cream);
+    margin-bottom: 0.4rem;
+  }
+  .product-card p { font-size: 0.82rem; color: rgba(253,248,239,0.55); line-height: 1.6; }
+  .product-tag {
+    display: inline-block; margin-top: 1rem;
+    background: var(--amber); color: var(--white);
+    font-size: 0.72rem; letter-spacing: 0.06em; text-transform: uppercase;
+    padding: 0.3rem 0.8rem; border-radius: 1rem;
+  }
+
+  /* ─── WHY ─── */
+  .why { padding: 6rem 5%; }
+  .why-inner {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: center;
+  }
+  .why-list { list-style: none; margin-top: 2rem; }
+  .why-list li {
+    display: flex; align-items: flex-start; gap: 1.2rem;
+    padding: 1.4rem 0; border-bottom: 1px solid rgba(200,134,42,0.15);
+    font-size: 0.95rem; line-height: 1.65; color: var(--text-mid); font-weight: 300;
+  }
+  .why-list li:first-child { border-top: 1px solid rgba(200,134,42,0.15); }
+  .why-icon {
+    width: 42px; height: 42px; min-width: 42px;
+    background: var(--wheat); border-radius: 0.75rem;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.2rem;
+  }
+  .why-list li strong { display: block; color: var(--crust); font-weight: 500; margin-bottom: 0.2rem; }
+  .why-map {
+    background: var(--white);
+    border-radius: 2rem;
+    overflow: hidden;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.1);
+    position: relative;
+  }
+  .map-header {
+    background: var(--crust); color: var(--cream);
+    padding: 1.2rem 1.8rem;
+    display: flex; align-items: center; gap: 0.8rem;
+  }
+  .map-header h3 { font-family: 'Playfair Display', serif; font-size: 1rem; }
+  .map-frame {
+    width: 100%; height: 400px;
+    border: none; display: block;
+  }
+  .map-footer {
+    padding: 1.2rem 1.8rem;
+    background: var(--cream);
+  }
+  .map-footer p { font-size: 0.82rem; color: var(--text-mid); line-height: 1.6; }
+  .map-footer a { color: var(--amber); text-decoration: none; }
+
+  /* ─── COVERAGE ─── */
+  .coverage {
+    background: linear-gradient(135deg, var(--green) 0%, #1A3A16 100%);
+    padding: 5rem 5%; text-align: center; color: var(--cream);
+  }
+  .coverage .section-tag { color: rgba(245,230,200,0.7); justify-content: center; }
+  .coverage .section-tag::before { background: var(--wheat); }
+  .coverage h2 { color: var(--cream); margin-bottom: 1rem; }
+  .coverage p { font-size: 1rem; opacity: 0.75; max-width: 520px; margin: 0 auto 3rem; font-weight: 300; }
+  .countries {
+    display: flex; justify-content: center; gap: 3rem; flex-wrap: wrap;
+  }
+  .country-chip {
+    display: flex; align-items: center; gap: 0.8rem;
+    background: rgba(255,255,255,0.1);
+    border: 1px solid rgba(255,255,255,0.2);
+    padding: 1rem 2rem; border-radius: 2rem;
+    font-size: 1rem; font-weight: 500;
+    transition: background 0.2s;
+  }
+  .country-chip:hover { background: rgba(255,255,255,0.18); }
+  .flag { font-size: 1.8rem; }
+
+  /* ─── CONTACT ─── */
+  .contact { padding: 6rem 5%; }
+  .contact-grid {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: start;
+  }
+  .contact-info h2 { margin-bottom: 1.5rem; }
+  .contact-info p { font-size: 0.95rem; color: var(--text-mid); line-height: 1.75; font-weight: 300; margin-bottom: 2rem; }
+  .contact-details { list-style: none; }
+  .contact-details li {
+    display: flex; align-items: flex-start; gap: 1rem;
+    padding: 1rem 0; border-bottom: 1px solid rgba(200,134,42,0.12);
+    font-size: 0.9rem; color: var(--text-mid);
+  }
+  .contact-details li:first-child { border-top: 1px solid rgba(200,134,42,0.12); }
+  .cd-icon {
+    width: 36px; height: 36px; min-width: 36px;
+    background: var(--wheat); border-radius: 0.6rem;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1rem;
+  }
+  .contact-details a { color: var(--amber); text-decoration: none; }
+  .contact-details a:hover { text-decoration: underline; }
+  .contact-details strong { display: block; color: var(--crust); font-weight: 500; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 0.15rem; }
+  .contact-form {
+    background: var(--white);
+    border-radius: 2rem; padding: 2.5rem;
+    box-shadow: 0 8px 40px rgba(0,0,0,0.07);
+  }
+  .contact-form h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.4rem; font-weight: 700; color: var(--crust);
+    margin-bottom: 1.8rem;
+  }
+  .form-row { margin-bottom: 1.2rem; }
+  .form-row label {
+    display: block; font-size: 0.78rem; font-weight: 500;
+    text-transform: uppercase; letter-spacing: 0.06em;
+    color: var(--text-mid); margin-bottom: 0.45rem;
+  }
+  .form-row input, .form-row textarea, .form-row select {
+    width: 100%; padding: 0.85rem 1rem;
+    border: 1.5px solid rgba(200,134,42,0.2);
+    border-radius: 0.75rem; background: var(--cream);
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.9rem; color: var(--text-dark);
+    transition: border-color 0.2s; outline: none;
+    appearance: none;
+  }
+  .form-row input:focus, .form-row textarea:focus, .form-row select:focus {
+    border-color: var(--amber);
+  }
+  .form-row textarea { resize: vertical; min-height: 110px; }
+  .form-submit {
+    width: 100%;
+    background: var(--crust); color: var(--cream);
+    border: none; padding: 1rem; border-radius: 2rem;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.9rem; font-weight: 500; letter-spacing: 0.06em;
+    cursor: pointer; transition: background 0.2s, transform 0.15s;
+    margin-top: 0.5rem;
+  }
+  .form-submit:hover { background: var(--amber); transform: translateY(-1px); }
+
+  /* ─── FOOTER ─── */
+  footer {
+    background: var(--text-dark); color: var(--cream);
+    padding: 4rem 5% 2rem;
+  }
+  .footer-grid {
+    display: grid; grid-template-columns: 2fr 1fr 1fr;
+    gap: 4rem; margin-bottom: 3rem;
+  }
+  .footer-brand p { font-size: 0.88rem; line-height: 1.75; opacity: 0.6; margin: 1rem 0; font-weight: 300; max-width: 300px; }
+  .footer-brand .f-logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.6rem; font-weight: 900; color: var(--cream);
+  }
+  .footer-brand .f-logo span { color: var(--amber); }
+  .footer-col h4 {
+    font-size: 0.75rem; font-weight: 500;
+    text-transform: uppercase; letter-spacing: 0.1em;
+    color: var(--amber); margin-bottom: 1.2rem;
+  }
+  .footer-col ul { list-style: none; }
+  .footer-col ul li { margin-bottom: 0.65rem; }
+  .footer-col ul a { color: rgba(253,248,239,0.6); text-decoration: none; font-size: 0.88rem; transition: color 0.2s; }
+  .footer-col ul a:hover { color: var(--cream); }
+  .footer-bottom {
+    border-top: 1px solid rgba(255,255,255,0.08);
+    padding-top: 1.8rem;
+    display: flex; justify-content: space-between; align-items: center;
+    font-size: 0.8rem; opacity: 0.45;
+  }
+
+  /* ─── ANIMATIONS ─── */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.95); }
+    to { opacity: 1; transform: scale(1); }
+  }
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-14px); }
+  }
+
+  /* scroll reveal */
+  .reveal {
+    opacity: 0; transform: translateY(24px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+  }
+  .reveal.visible { opacity: 1; transform: translateY(0); }
+
+  /* ─── RESPONSIVE ─── */
+  @media (max-width: 768px) {
+    nav { padding: 1rem 4%; }
+    .nav-links { display: none; }
+    .hero { grid-template-columns: 1fr; padding: 6rem 4% 3rem; gap: 3rem; }
+    .hero-visual { order: -1; }
+    .bread-circle { width: min(280px, 70vw); }
+    .about-grid, .why-inner, .contact-grid { grid-template-columns: 1fr; gap: 3rem; }
+    .about-visual { display: none; }
+    .footer-grid { grid-template-columns: 1fr; gap: 2rem; }
+    .footer-bottom { flex-direction: column; gap: 0.5rem; text-align: center; }
+    .stats-strip { flex-wrap: wrap; }
+    .stat-item { border: none; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">Akiyda<span>.</span></div>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#products">Products</a></li>
+    <li><a href="#coverage">Coverage</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-text">
+    <div class="hero-eyebrow">Nairobi, Kenya — Est. 2000</div>
+    <h1>Baked with<br>Love, <em>Eaten</em><br>with Joy.</h1>
+    <p>Akiyda 2000 Ltd manufactures and distributes premium baked products under the <strong>Akyida Brand</strong> — fresh, wholesome bread that Kenyan families have trusted for over two decades.</p>
+    <div class="hero-btns">
+      <a href="#contact" class="btn-primary">Reach Us</a>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <div class="bread-circle">
+      <div class="bread-inner">🍞</div>
+      <div class="badge">✅ Since 2000</div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="stats-strip">
+  <div class="stat-item">
+    <div class="stat-num">25+</div>
+    <div class="stat-label">Years of Baking</div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-num">5</div>
+    <div class="stat-label">Bread Sizes</div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-num">2</div>
+    <div class="stat-label">Countries Served</div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-num">100%</div>
+    <div class="stat-label">Fresh Daily</div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section class="section about" id="about">
+  <div class="about-grid">
+    <div class="about-text reveal">
+      <div class="section-tag">Who We Are</div>
+      <h2>Nairobi's Trusted<br>Bread Maker</h2>
+      <p>Akiyda 2000 Ltd has been at the heart of Kenya's baking industry since the year 2000. Our <strong>Akyida Brand</strong> was built on a passion for quality baking — bringing freshness, great taste, and consistency to consumers across the region.</p>
+      <p>Our bread is celebrated for its <strong>irresistible taste</strong>, freshness, quality, compactness and consistency — qualities that have made it a staple in homes across Kenya and Tanzania.</p>
+    </div>
+    <div class="about-visual reveal">
+      <div class="about-card">
+        <div class="card-icon">🌾</div>
+        <h3>Quality Ingredients</h3>
+        <p>Only the finest locally-sourced grains and ingredients go into every loaf we bake.</p>
+      </div>
+      <div class="about-card">
+        <div class="card-icon">🚛</div>
+        <h3>Fleet Delivery</h3>
+        <p>A dedicated fleet of vehicles ensures freshness from our Nairobi factory to your doorstep.</p>
+      </div>
+      <div class="about-card">
+        <div class="card-icon">🏭</div>
+        <h3>Modern Facility</h3>
+        <p>Our Enterprise Road factory operates to the highest food safety and hygiene standards.</p>
+      </div>
+      <div class="about-card">
+        <div class="card-icon">❤️</div>
+        <h3>Community First</h3>
+        <p>Proudly Kenyan, we invest in local communities and support livelihoods across the supply chain.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section class="products" id="products">
+  <div class="section-tag">Our Range</div>
+  <h2>Bread for Every Home</h2>
+  <p class="products-subtitle">From compact 200g to generous 1.5kg — produced and packaged in five sizes, available as white and brown.</p>
+  <div class="products-grid reveal">
+    <div class="product-card">
+      <img class="product-img" src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=400&h=300&fit=crop&q=80" alt="200g White or Brown Bread Loaf" loading="lazy" onerror="this.style.display='none'">
+      <h3>200g Loaf</h3>
+      <p>Perfect for individuals or small households. Affordable everyday goodness.</p>
+      <span class="product-tag">White &amp; Brown</span>
+    </div>
+    <div class="product-card">
+      <img class="product-img" src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=400&h=300&fit=crop&q=80" alt="400g White or Brown Bread Loaf" loading="lazy" onerror="this.style.display='none'">
+      <h3>400g Loaf</h3>
+      <p>A popular mid-size option for couples and small families on the go.</p>
+      <span class="product-tag">White &amp; Brown</span>
+    </div>
+    <div class="product-card">
+      <img class="product-img" src="https://images.unsplash.com/photo-1574085733277-851d9d856a3a?w=400&h=300&fit=crop&q=80" alt="700g Bestselling Family Bread Loaf" loading="lazy" onerror="this.style.display='none'">
+      <h3>700g Loaf</h3>
+      <p>Our bestselling size — the perfect family loaf, fresh every morning.</p>
+      <span class="product-tag">White &amp; Brown</span>
+    </div>
+    <div class="product-card">
+      <img class="product-img" src="https://images.unsplash.com/photo-1620921568790-c0425a2c4c8e?w=400&h=300&fit=crop&q=80" alt="1kg Large Family Bread Loaf" loading="lazy" onerror="this.style.display='none'">
+      <h3>1kg Loaf</h3>
+      <p>Great value for larger families and those who love plenty of bread.</p>
+      <span class="product-tag">White &amp; Brown</span>
+    </div>
+    <div class="product-card">
+      <img class="product-img" src="https://images.unsplash.com/photo-1586444248902-2f64eddc13df?w=400&h=300&fit=crop&q=80" alt="1.5kg Flagship Large Bread Loaf" loading="lazy" onerror="this.style.display='none'">
+      <h3>1.5kg Loaf</h3>
+      <p>Our flagship large loaf — maximum freshness, maximum value for bulk buyers.</p>
+      <span class="product-tag">White &amp; Brown</span>
+    </div>
+  </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section class="why section" id="why">
+  <div class="why-inner">
+    <div class="reveal">
+      <div class="section-tag">Why Choose Akiyda</div>
+      <h2>Freshness You Can<br>Taste &amp; Trust</h2>
+      <ul class="why-list">
+        <li>
+          <div class="why-icon">🌟</div>
+          <div>
+            <strong>Irresistible Taste</strong>
+            A unique baking recipe that has kept customers coming back for 25 years.
+          </div>
+        </li>
+        <li>
+          <div class="why-icon">📦</div>
+          <div>
+            <strong>5 Size Options</strong>
+            From 200g to 1.5kg in white or brown — something for every preference and budget.
+          </div>
+        </li>
+        <li>
+          <div class="why-icon">🚚</div>
+          <div>
+            <strong>Daily Fresh Delivery</strong>
+            Our vehicle fleet delivers directly from the Nairobi factory to retail points every day.
+          </div>
+        </li>
+        <li>
+          <div class="why-icon">🏷️</div>
+          <div>
+            <strong>Consistent Quality</strong>
+            Every loaf is produced to exact specifications for uniform taste, texture, and weight.
+          </div>
+        </li>
+      </ul>
+    </div>
+    <div class="why-map reveal">
+      <div class="map-header">
+        <span>📍</span>
+        <h3>Visit Our Factory</h3>
+      </div>
+      <iframe
+        class="map-frame"
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3988.8082!2d36.8167!3d-1.28333!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zLTHCsDE3JzAwLjAiTiAzNsKwNDknMDAuMCJF!5e0!3m2!1sen!2ske!4v1700000000000!5m2!1sen!2ske"
+        allowfullscreen
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        title="Akiyda 2000 Ltd Location Map">
+      </iframe>
+      <div class="map-footer">
+        <p>📌 Behind City Mattress, Opposite City Stadium,<br>Factory Street, Enterprise Rd, Nairobi — 00500<br>
+        <a href="https://www.google.com/maps?daddr=-1.28333,36.8167" target="_blank" rel="noopener">Get Directions →</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COVERAGE -->
+<section class="coverage" id="coverage">
+  <div class="section-tag">Our Reach</div>
+  <h2>Serving Two Nations</h2>
+  <p>Our fleet of distribution vehicles ensures Akyida bread reaches homes, supermarkets, and retailers across Kenya and Tanzania — fresh, every single day.</p>
+  <div class="countries">
+    <div class="country-chip"><span class="flag">🇰🇪</span> Kenya</div>
+    <div class="country-chip"><span class="flag">🇹🇿</span> Tanzania</div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section contact" id="contact">
+  <div class="contact-grid">
+    <div class="contact-info reveal">
+      <div class="section-tag">Get in Touch</div>
+      <h2>We'd Love to<br>Hear from You</h2>
+      <p>Whether you're a retailer, distributor, or a customer with a question — our team is ready to help. Reach us at our Nairobi factory or send us a message.</p>
+      <ul class="contact-details">
+        <li>
+          <div class="cd-icon">📍</div>
+          <div>
+            <strong>Address</strong>
+            Behind City Mattress, Opp City Stadium, Factory Street, Enterprise Rd, Nairobi 00500
+          </div>
+        </li>
+        <li>
+          <div class="cd-icon">📞</div>
+          <div>
+            <strong>Phone</strong>
+            <a href="tel:+254731999944">+254 731 999 944</a>
+          </div>
+        </li>
+        <li>
+          <div class="cd-icon">🕐</div>
+          <div>
+            <strong>Working Hours</strong>
+            Monday – Saturday, 6:00 AM – 6:00 PM
+          </div>
+        </li>
+        <li>
+          <div class="cd-icon">🌍</div>
+          <div>
+            <strong>Distribution</strong>
+            Kenya &amp; Tanzania
+          </div>
+        </li>
+      </ul>
+    </div>
+    <div class="contact-form reveal">
+      <h3>Send Us a Message</h3>
+      <div class="form-row">
+        <label>Your Name</label>
+        <input type="text" placeholder="e.g. Jane Wanjiku">
+      </div>
+      <div class="form-row">
+        <label>Phone / Email</label>
+        <input type="text" placeholder="+254 7XX XXX XXX or you@email.com">
+      </div>
+      <div class="form-row">
+        <label>I'm a…</label>
+        <select>
+          <option>Retailer / Shop Owner</option>
+          <option>Distributor</option>
+          <option>Individual Customer</option>
+          <option>Other</option>
+        </select>
+      </div>
+      <div class="form-row">
+        <label>Message</label>
+        <textarea placeholder="Tell us how we can help you…"></textarea>
+      </div>
+      <button class="form-submit" onclick="alert('Thank you! We will get back to you shortly.')">Send Message →</button>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="f-logo">Akiyda<span>2000</span></div>
+      <p>Manufacturing and distributing premium baked products since 2000. Proudly Kenyan, serving Kenya and Tanzania with freshness every day.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#products">Our Products</a></li>
+        <li><a href="#coverage">Coverage</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="tel:+254731999944">+254 731 999 944</a></li>
+        <li><a href="https://www.google.com/maps?daddr=-1.28333,36.8167" target="_blank">Get Directions</a></li>
+        <li><a href="http://minigrp.com/akiyda-2000-ltd/4586744260/">Company Profile</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 Akiyda 2000 Ltd. All rights reserved. Nairobi, Kenya.</span>
+    <span>Fresh Bread · Trusted Quality · Since 2000</span>
+  </div>
+</footer>
+
+<script>
+  // Scroll reveal
+  const reveals = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((e, i) => {
+      if (e.isIntersecting) {
+        setTimeout(() => e.target.classList.add('visible'), i * 80);
+      }
+    });
+  }, { threshold: 0.12 });
+  reveals.forEach(r => observer.observe(r));
+
+  // Smooth nav active highlight
+  const sections = document.querySelectorAll('section[id]');
+  const navLinks = document.querySelectorAll('.nav-links a');
+  window.addEventListener('scroll', () => {
+    let current = '';
+    sections.forEach(s => {
+      if (window.scrollY >= s.offsetTop - 120) current = s.id;
+    });
+    navLinks.forEach(a => {
+      a.style.color = a.getAttribute('href') === '#' + current ? 'var(--amber)' : '';
+    });
+  });
+</script>
+</body>
+</html>
